@@ -1,8 +1,8 @@
 
 
 
-There is lasses provided to us for exercise, classes we built based on famous algorithms and helping classes to help.
-For private methods based on famous algorithms please visit WIKI relevant page: 
+## There is classes provided to us for exercise, private methods built based on famous algorithms and helping classes to help.
+For private methods based on famous algorithms please visit WIKI relevant page: https://github.com/kuty007/Ex3-OOP.wiki.git
 
  ## Node Data:
  
@@ -23,13 +23,13 @@ https://en.wikipedia.org/wiki/Directed_graph
  # Directed Weighted Graph Algorithms:
  ***Represents algorithms that can be used on directed graph:***
 
- ### isConnected - Cheking if there is a valid path from each node to others.
+ ### is Connected - Checking if there is a valid path from each node to others.
  https://en.wikipedia.org/wiki/Connectivity_(graph_theory)
 
  - **Method** - Using a ***isConnected_bfs*** and ***Transpose*** functions.
  
  
-  ### Shoretest Path - Presents the shortest path between source to destination. 
+  ### Shortest Path - Presents the shortest path between source to destination. 
   - **Method** - Checks the shortest route using a Dijkstra function.
   - Checking for extreme cases - same node added twice, the node does not exist in the graph.
  
@@ -39,17 +39,20 @@ https://en.wikipedia.org/wiki/Directed_graph
  
  
  ### Center - Finds the vertex which minimizes the max distance to all the other nodes
- Method - Checks the shortest path between a vertex and the rest of the vertices, compares the lengths of the orbits and selects the longest one. Do this for each vertex and finally compare the maximum of all and take the lowest.
+ - **Method** - Checks the shortest path between a vertex and the rest of the vertices, compares the lengths of the orbits and selects the longest one. Do this for each vertex and finally compare the maximum of all and take the lowest.
  *Checking for extreme cases* - if the graph not connected we can't find a center.
  
  
  https://en.wikipedia.org/wiki/Graph_center
  
   ### TSP - Travelling salesman problem - Computes a list of consecutive nodes wich go over all the nodes in cities.
- 
- https://en.wikipedia.org/wiki/Travelling_salesman_problem
- 
+  https://en.wikipedia.org/wiki/Travelling_salesman_problem
+- **Method**
+ - Checking for extreme cases - 
+
+
+
  ![Sa_poland_tsp](https://user-images.githubusercontent.com/80645472/147453871-36d85b77-5dd2-44d3-8109-51fe13cf781a.gif)
  
-# Private method that we used:
+
 

@@ -1,6 +1,11 @@
 # Welcome to the Ex3-OOP wiki!
 # Compare times between language python VS java
-## the order in the table are by this oreder:
+### The data were sampled on a computer with the following characteristics:
+-- RAM Memory: 16.0 GB 
+-- Processor: AMD Ryzen 5 4500U with Radeon Graphics 2.38 GHz
+-- System: Windows 10 Home,20H2
+-- System type: 64-bit
+## the order in the table are by this order:
 
 ![Screenshot 2021-12-28 001530](https://user-images.githubusercontent.com/80645472/147510528-84ae6740-c952-4f2e-9b79-abb0b1d11f23.jpg)
 

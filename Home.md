@@ -2,7 +2,7 @@
 
 
 ## There is classes provided to us for exercise, private methods built based on famous algorithms and helping classes to help.
-For private methods based on famous algorithms please visit WIKI relevant page: https://github.com/kuty007/Ex3-OOP.wiki.git
+For private methods based on famous algorithms please visit [WIKI relevant page](./../wiki)
 
  ## Node Data:
  

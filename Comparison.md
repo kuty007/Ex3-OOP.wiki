@@ -1,8 +1,8 @@
 # Compare times between language python VS java
 ### The data were sampled on a computer with the following characteristics:
 - RAM Memory: 16.0 GB 
-- Processor: AMD Ryzen 5 4500U with Radeon Graphics 2.38 GHz
-- System: Windows 10 Home,20H2
+- Processor: Intel(R) Core(TM) i7-8750H CPU @ 2.20GHz   
+- System: Windows 11 Home
 - System type: 64-bit
 
  ***The graph is shown in the following order:***

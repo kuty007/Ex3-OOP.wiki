@@ -32,6 +32,10 @@ To get the graph scaled the out of bound times were replaced by 50+ seconds
 |   1,000 Nodes    |   0.09 sec   |   0.07 sec     | Too long| 0.08 sec |
 |   10,000 Nodes   |   0.87 sec   |   0.57 sec     | Too long|  0.67 sec|
 |  100,000 Nodes   |   18.11 sec  |   12.62 sec    | Too long| 21.66 sec|
+|  G1 - 16 Nodes   |   0.03 sec   |    0.03 sec    | 0.03 sec| 0.03 sec |
+|  G2 - 31 Nodes   |   0.03 sec   |    0.03 sec    | 0.07 sec| 0.03 sec |
+|  G3 - 48 Nodes   |   0.03 sec   |    0.03 sec    | 0.21 sec| 0.03 sec |
+
 
 
 
@@ -41,10 +45,10 @@ To get the graph scaled the out of bound times were replaced by 50+ seconds
 | ---------------  | ------------ | -------------  | ------------------------- | ------- |-----  |
 |   1,000 Nodes    |    761 ms    |      58 ms     |        56 ms              |  3 sec  |70 ms  |
 |   10,000 Nodes   |    18 sec    |     133 ms     |       302 sec             |  Long   | 396 ms|
-|  100,000 Nodes   |  Tooo Long   |      6 sec     |       22 sec              |Tooo Long| 31 sec|
-
-
-
+|  100,000 Nodes   |  Tooo Long   |      6 sec     |       22 sec              |Too Long | 31 sec|
+|  G1 - 16 Nodes   |    32 ms     |      17 ms     |       22 sec              |  42 ms  | 32 ms |
+|  G2 - 31 Nodes   |    32 ms     |      31 ms     |       22 sec              |  54 ms  | 47 ms |
+|  G3 - 48 Nodes   |    17 ms     |      48 ms     |       22 sec              | 196 ms  | 54 ms |
 
 
 

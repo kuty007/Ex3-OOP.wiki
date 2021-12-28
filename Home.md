@@ -1,4 +1,4 @@
-Welcome to the Ex3-OOP wiki!
+# Welcome to the Ex3-OOP wiki!
 # Compare times between language python VS java
 ## the order in the table are by this oreder:
 
@@ -7,11 +7,11 @@ Welcome to the Ex3-OOP wiki!
 
 ![Screenshot 2021-12-28 003018](https://user-images.githubusercontent.com/80645472/147511259-b4a1165b-0591-4db9-974f-5ad5c80bfc86.jpg)
 
-*This graph made with plotly and can show more function,codes for those table graph are in the compare file.
+This graph made with plotly and can show more function,codes for those table graph are in the compare file.
 
 ![Screenshot 2021-12-27 235640](https://user-images.githubusercontent.com/80645472/147509919-8bd08d55-f2ec-4c3a-923b-61b97bd1a704.jpg)
 
-*to get the graph scaled the out of bound times were replaced by 50+ seconds
+To get the graph scaled the out of bound times were replaced by 50+ seconds
 
 # Python table time algorhitms:
 

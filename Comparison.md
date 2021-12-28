@@ -23,8 +23,6 @@ This graph made with ***Plotly*** and can show more function, codes for those ta
 
 ![compairs2](https://user-images.githubusercontent.com/92925727/147593416-ea126248-3994-40b6-b028-7eb54755a70d.jpeg)
 
-![Screenshot 2021-12-27 235640](https://user-images.githubusercontent.com/80645472/147509919-8bd08d55-f2ec-4c3a-923b-61b97bd1a704.jpg)
-
 To get the graph scaled the out of bound times were replaced by 50+ seconds
 
 # Python table time algorithms:

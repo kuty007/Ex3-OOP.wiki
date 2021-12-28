@@ -17,9 +17,11 @@
 
 
 
-![Screenshot 2021-12-28 003018](https://user-images.githubusercontent.com/80645472/147511259-b4a1165b-0591-4db9-974f-5ad5c80bfc86.jpg)
+![compairs1](https://user-images.githubusercontent.com/92925727/147593412-c9ff204e-195a-4719-9403-984503f7240c.jpeg)
 
 This graph made with ***Plotly*** and can show more function, codes for those table graph are in the compare file.
+
+![compairs2](https://user-images.githubusercontent.com/92925727/147593416-ea126248-3994-40b6-b028-7eb54755a70d.jpeg)
 
 ![Screenshot 2021-12-27 235640](https://user-images.githubusercontent.com/80645472/147509919-8bd08d55-f2ec-4c3a-923b-61b97bd1a704.jpg)
 

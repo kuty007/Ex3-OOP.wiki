@@ -27,12 +27,11 @@ To get the graph scaled the out of bound times were replaced by 50+ seconds
 
 # Python table time algorithms:
 
-| Number of Nodes  | Is connected | Shortest Path  | Shortest Path Destenation | Center  |  Tsp  |
-| ---------------  | ------------ | -------------  | ------------------------- | ------- |-----  |
-|   1,000 Nodes    ||||||
-|   10,000 Nodes   ||||||
-|  100,000 Nodes   ||||||
-| 1,000,000 Nodes  ||||||
+| Number of Nodes  | Is connected | Shortest Path  | Center  |   Tsp    |
+| ---------------  | ------------ | -------------  | ------- |  ------  |
+|   1,000 Nodes    |   0.09 sec   |   0.07 sec     |         | 0.08 sec |
+|   10,000 Nodes   |   0.87 sec   |   0.57 sec     |         |  0.67 sec|
+|  100,000 Nodes   |   18.11 sec  |   12.62 sec    |         | 21.66 sec|
 
 
 

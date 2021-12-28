@@ -2,7 +2,7 @@
 
 
 ## There is classes provided to us for exercise, private methods built based on famous algorithms and helping classes to help.
-For private methods based on famous algorithms please visit [WIKI relevant page](./../wiki/Private Methods)
+For private methods based on famous algorithms please visit [WIKI relevant page](./../wiki/Private methods)
 
  ## Node Data:
  

@@ -1,4 +1,9 @@
 
+
+
+There is lasses provided to us for exercise, classes we built based on famous algorithms and helping classes to help.
+For private methods based on famous algorithms please visit WIKI relevant page: 
+
  ## Node Data:
  
 Represents vertex of Directed Weighted Graph - construct of key and location. 
